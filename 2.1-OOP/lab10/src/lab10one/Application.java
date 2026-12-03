@@ -1,4 +1,4 @@
-package lab8one;
+package lab10one;
 
 import java.util.HashMap;
 import java.util.Map;

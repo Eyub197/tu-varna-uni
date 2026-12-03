@@ -1,4 +1,4 @@
-package lab8one;
+package lab10one;
 
 public class Page implements Comparable<Page> {
     private int number;
