@@ -27,7 +27,7 @@ public class Page implements Comparable<Page> {
     }
 
     public void setContent(String content) {
-        if(content == null || content.isEmpty()) {
+        if (content == null || content.isEmpty()) {
             throw new InvalidPageException("Content must not be empty");
         }
 

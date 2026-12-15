@@ -3,7 +3,7 @@
     <option name="ALTERNATIVE_JRE_PATH" value="26" />
     <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
     <option name="MAIN_CLASS_NAME" value="task2.Application" />
-    <module name="00_tu-varna-uni" />
+    <module name="oop-lab2" />
     <extension name="coverage">
       <pattern>
         <option name="PATTERN" value="task2.*" />

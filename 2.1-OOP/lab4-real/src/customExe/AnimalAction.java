@@ -1,7 +1,6 @@
 package customExe;
 
-@Functio
-nalInterface
+@FunctionalInterface
 public interface AnimalAction {
     String execute(Animal animal);
 }

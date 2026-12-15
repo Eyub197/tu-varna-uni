@@ -2,6 +2,8 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../01_labs/bin/testing-github-cli" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../01_labs/bin/web-security" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/../01_labs/testing-github-cli" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/../01_labs/web-security" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/../02_learning" vcs="Git" />
